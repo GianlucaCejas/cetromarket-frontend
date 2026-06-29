@@ -1,0 +1,756 @@
+/* Wrapper general */
+.repartidor-wrapper {
+    min-height: 100vh;
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.repartidor-header {
+    display: flex;
+    align-items: center;
+    padding: 14px 24px;
+    gap: 16px;
+    background: #2d2d2d;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.repartidor-header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.repartidor-avatar {
+    width: 40px;
+    height: 40px;
+    background: #444;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.repartidor-bienvenido {
+    font-weight: bold;
+    font-size: 14px;
+    color: white;
+}
+
+.repartidor-btn-volver {
+    background: #3a7bd5;
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.repartidor-btn-volver:hover { background: #2c5fb3; }
+
+.repartidor-btn-logout {
+    background: #c0392b;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: auto;
+    transition: background 0.2s;
+}
+
+.repartidor-btn-logout:hover { background: #a93226; }
+
+/* Mensajes */
+.repartidor-error {
+    color: #c0392b;
+    background: #fde;
+    padding: 10px 16px;
+    margin: 12px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.repartidor-exito {
+    background: #dfd;
+    color: #2d8c2d;
+    padding: 10px 16px;
+    margin: 12px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.repartidor-cargando {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-size: 16px;
+}
+
+.repartidor-vacio {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+    font-size: 15px;
+}
+
+/* Contenido */
+.repartidor-contenido {
+    padding: 24px;
+}
+
+.repartidor-titulo {
+    color: #333;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* Alertas / Dashboard cards */
+.repartidor-alertas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    padding: 24px 24px 0;
+}
+
+.alert-card {
+    background: white;
+    border-radius: 14px;
+    padding: 18px;
+    border: 1px solid rgba(0,0,0,0.08);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.alert-title {
+    margin: 0 0 8px;
+    font-size: 0.85rem;
+    color: #555;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.alert-value {
+    font-size: 2rem;
+    color: #0d3b66;
+    margin-bottom: 8px;
+}
+
+.alert-text {
+    font-size: 0.92rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+.alert-warning { border-color: #E6B800; }
+.alert-ok { border-color: #2d8c2d; }
+.alert-critical { border-color: #c0392b; }
+
+/* Tabs de navegación */
+.repartidor-tabs-nav {
+    display: flex;
+    background: white;
+    border-bottom: 2px solid #eee;
+    padding: 0 24px;
+    margin-top: 20px;
+}
+
+.repartidor-tab-btn {
+    background: none;
+    border: none;
+    color: #888;
+    padding: 14px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s;
+}
+
+.repartidor-tab-btn:hover { color: #333; }
+
+.repartidor-tab-btn.activo {
+    color: #E6B800;
+    border-bottom: 3px solid #E6B800;
+}
+
+/* Tarjetas de rutas */
+.rutas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.ruta-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    border: 2px solid #E6B800;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.ruta-card.en-ruta {
+    border: 2px solid #E6B800;
+    background: #fffdf0;
+}
+
+.ruta-card.finalizada {
+    opacity: 0.8;
+    border: 1px solid #ccc;
+}
+
+.ruta-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.ruta-numero { font-weight: bold; font-size: 15px; color: #333; }
+.ruta-zona { font-size: 14px; color: #444; margin: 4px 0; }
+.ruta-pedidos { font-size: 13px; color: #666; margin-bottom: 10px; }
+.ruta-estado { margin-bottom: 14px; }
+
+.ruta-btn-iniciar {
+    background: #E6B800;
+    color: #333;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 13px;
+    width: 100%;
+    transition: background 0.2s;
+}
+
+.ruta-btn-iniciar:hover { background: #cc9900; }
+
+.ruta-btn-ver {
+    background: #2d2d2d;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 13px;
+    width: 100%;
+    transition: background 0.2s;
+}
+
+.ruta-btn-ver:hover { background: #444; }
+
+/* Badges */
+.badge-tarde {
+    background: #E6B800;
+    color: #333;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.badge-noche {
+    background: #3a3a8c;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.badge-pendiente {
+    background: #aaa;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.badge-en-ruta {
+    background: #E6B800;
+    color: #333;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.badge-finalizada {
+    background: #2d8c2d;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.badge-despacho {
+    background: #5a5aaa;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.badge-en-camino {
+    background: #E6B800;
+    color: #333;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.badge-entregado {
+    background: #2d8c2d;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.badge-estado-pedido {
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Tabla de entregas */
+.detalle-ruta-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.detalle-ruta-titulo {
+    font-weight: bold;
+    font-size: 15px;
+    color: #333;
+}
+
+.detalle-ruta-zona {
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+}
+
+.entregas-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.entregas-tabla th {
+    background: #2d2d2d;
+    color: white;
+    padding: 12px 16px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.entregas-tabla td {
+    padding: 10px 12px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+    color: #333;
+}
+
+.fila-entregada td { background: #f0fff0; color: #555; }
+.fila-seleccionada td { background: #fff8e1 !important; }
+
+.entrega-btn-entregar {
+    background: #E6B800;
+    color: #333;
+    border: none;
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 12px;
+    transition: background 0.2s;
+}
+
+.entrega-btn-entregar:hover { background: #cc9900; }
+.entrega-confirmada { color: #2d8c2d; font-weight: bold; font-size: 13px; }
+.entrega-pendiente { color: #888; font-size: 13px; }
+
+/* Sección despacho */
+.despacho-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.despacho-acciones {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.btn-seleccionar-todos {
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    color: #333;
+    transition: background 0.2s;
+}
+
+.btn-seleccionar-todos:hover { background: #e6e6e6; }
+
+.btn-generar-ruta {
+    background: #E6B800;
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.btn-generar-ruta:hover { background: #cc9900; }
+
+.btn-generar-ruta.disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+/* Confirmar entrega */
+.confirmar-card {
+    background: white;
+    border-radius: 16px;
+    padding: 40px;
+    max-width: 450px;
+    margin: 40px auto;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+}
+
+.confirmar-titulo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.confirmar-pedido {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 16px;
+}
+
+.confirmar-instruccion {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.confirmar-input {
+    width: 100%;
+    padding: 14px;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 4px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+    text-transform: uppercase;
+}
+
+.confirmar-input:focus {
+    outline: none;
+    border-color: #2d2d2d;
+}
+
+.confirmar-error {
+    color: #c0392b;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.confirmar-btn {
+    width: 100%;
+    padding: 14px;
+    background: #2d2d2d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.confirmar-btn:hover { background: #444; }
+.confirmar-btn:disabled { background: #aaa; cursor: not-allowed; }
+
+/* Modales */
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-card {
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    max-width: 500px;
+    width: min(95%, 500px);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+    z-index: 1001;
+}
+
+/* ── RESPONSIVE REPARTIDOR ── */
+@media (max-width: 768px) {
+
+    .repartidor-header {
+        padding: 12px 16px;
+        gap: 8px;
+    }
+
+    .repartidor-header-left {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .repartidor-bienvenido {
+        font-size: 13px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .repartidor-btn-logout {
+        padding: 8px 10px;
+        margin-left: 0;
+    }
+
+    .repartidor-btn-volver {
+        width: 100%;
+        margin-top: 6px;
+        text-align: center;
+    }
+
+    .repartidor-alertas {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 16px 16px 0;
+        gap: 10px;
+    }
+
+    .alert-card {
+        padding: 14px 12px;
+    }
+
+    .alert-value {
+        font-size: 1.6rem;
+    }
+
+    .alert-text {
+        font-size: 0.8rem;
+    }
+
+    .repartidor-tabs-nav {
+        padding: 0 8px;
+        overflow-x: auto;
+        white-space: nowrap;
+        margin-top: 12px;
+    }
+
+    .repartidor-tab-btn {
+        padding: 12px 14px;
+        font-size: 13px;
+    }
+
+    .repartidor-contenido {
+        padding: 16px;
+    }
+
+    .repartidor-titulo {
+        font-size: 17px;
+    }
+
+    .rutas-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .despacho-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .despacho-acciones {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .btn-seleccionar-todos,
+    .btn-generar-ruta {
+        width: 100%;
+        text-align: center;
+    }
+
+    .entregas-tabla {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .entregas-tabla th,
+    .entregas-tabla td {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    .confirmar-card {
+        padding: 24px 16px;
+        margin: 20px 16px;
+    }
+
+    .confirmar-titulo {
+        font-size: 18px;
+    }
+
+    .confirmar-input {
+        font-size: 16px;
+        letter-spacing: 2px;
+    }
+
+    .modal-card {
+        padding: 20px;
+        width: 95%;
+    }
+
+    .repartidor-error,
+    .repartidor-exito {
+        margin: 8px 16px;
+    }
+}
+
+@media (max-width: 400px) {
+    .repartidor-alertas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ── RESUMEN DEL DÍA ── */
+.resumen-dia {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.resumen-dia-card {
+    background: white;
+    border-radius: 12px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border: 1px solid rgba(0,0,0,0.08);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.resumen-dia-icono {
+    font-size: 28px;
+}
+
+.resumen-dia-valor {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #0d3b66;
+    line-height: 1;
+}
+
+.resumen-dia-label {
+    font-size: 12px;
+    color: #666;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-top: 4px;
+}
+
+@media (max-width: 768px) {
+    .resumen-dia {
+        grid-template-columns: 1fr;
+    }
+}
+
+.entrega-btn-fallido {
+    background: #c0392b;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 12px;
+    transition: background 0.2s;
+}
+
+.entrega-btn-fallido:hover { background: #a93226; }
+
+.entrega-fallida {
+    color: #c0392b;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.estadisticas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 8px;
+}
+
+.estadistica-card {
+    background: white;
+    border-radius: 14px;
+    padding: 24px 20px;
+    text-align: center;
+    border: 1px solid rgba(0,0,0,0.08);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}

@@ -1,0 +1,187 @@
+/* ── SHARED DESIGN SYSTEM ── */
+
+/* Cards de estadísticas / resumen */
+.stat-card {
+    background: white;
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border: 1px solid rgba(0,0,0,0.08);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.stat-card-icono {
+    font-size: 2rem;
+    min-width: 48px;
+    text-align: center;
+}
+
+.stat-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.stat-card-valor {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #0d3b66;
+    line-height: 1;
+}
+
+.stat-card-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.stat-card-texto {
+    font-size: 13px;
+    color: #888;
+    margin-top: 2px;
+}
+
+/* Grid de stat cards */
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+/* Variantes de color por borde izquierdo */
+.stat-card-warning { border-left: 4px solid #E6B800; }
+.stat-card-ok      { border-left: 4px solid #2d8c2d; }
+.stat-card-info    { border-left: 4px solid #3a7bd5; }
+.stat-card-danger  { border-left: 4px solid #c0392b; }
+.stat-card-neutral { border-left: 4px solid #aaa; }
+
+/* Cards de ítems (pedidos, rutas, órdenes) */
+.item-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    border: 2px solid #E6B800;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.item-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 4px;
+}
+
+.item-card-numero {
+    font-weight: bold;
+    font-size: 15px;
+    color: #333;
+}
+
+.item-card-meta {
+    font-size: 13px;
+    color: #666;
+    margin: 0;
+}
+
+.item-card-price {
+    font-size: 15px;
+    font-weight: bold;
+    color: #2d8c2d;
+    margin: 0;
+}
+
+/* Botones de item card */
+.item-card-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 4px;
+    letter-spacing: 0.3px;
+}
+
+.item-card-btn-primary {
+    background: #2d2d2d;
+    color: white;
+}
+
+.item-card-btn-primary:hover { background: #444; }
+
+.item-card-btn-accent {
+    background: #E6B800;
+    color: #333;
+}
+
+.item-card-btn-accent:hover { background: #cc9900; }
+
+.item-card-btn-danger {
+    background: #c0392b;
+    color: white;
+}
+
+.item-card-btn-danger:hover { background: #a93226; }
+
+/* Sección título */
+.seccion-titulo {
+    font-size: 11px;
+    font-weight: 700;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 0 0 12px 0;
+}
+
+/* Alertas */
+.alerta-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.alerta-banner-danger {
+    background: #fff3f3;
+    border: 1px solid #c0392b;
+    color: #c0392b;
+}
+
+.alerta-banner-warning {
+    background: #fff3cd;
+    border: 1px solid #E6B800;
+    color: #856404;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .stat-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-card-valor {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .stat-grid {
+        grid-template-columns: 1fr;
+    }
+}

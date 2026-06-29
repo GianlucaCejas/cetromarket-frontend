@@ -1,0 +1,401 @@
+.cliente-wrapper {
+    min-height: 100vh;
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+.cliente-header {
+    background: #2d2d2d;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.cliente-header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.cliente-logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #E6B800;
+}
+
+.cliente-bienvenido {
+    color: white;
+    font-size: 14px;
+}
+
+.cliente-header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cliente-btn-carrito {
+    background: #E6B800;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    position: relative;
+}
+
+.cliente-btn-carrito:disabled {
+    background: #888;
+    cursor: not-allowed;
+}
+
+.carrito-badge {
+    background: #c0392b;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 11px;
+    margin-left: 4px;
+}
+
+.cliente-btn-pedidos {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.cliente-btn-pedidos.activo {
+    background: #E6B800;
+    border-color: #E6B800;
+    color: #2d2d2d;
+    font-weight: bold;
+}
+
+.cliente-btn-volver {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.cliente-btn-logout {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Filtro categorías */
+.cliente-categorias {
+    display: flex;
+    gap: 8px;
+    padding: 16px 24px;
+    flex-wrap: wrap;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.cat-btn {
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    padding: 6px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.cat-btn:hover {
+    background: #e0e0e0;
+}
+
+.cat-btn.activo {
+    background: #2d2d2d;
+    color: white;
+    border-color: #2d2d2d;
+}
+
+/* Grilla de productos */
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+    padding: 24px;
+}
+
+.producto-card {
+    background: white;
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.producto-categoria {
+    font-size: 11px;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.producto-nombre {
+    font-size: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+.producto-marca {
+    font-size: 13px;
+    color: #777;
+}
+
+.producto-precio {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2d2d2d;
+    margin-top: 4px;
+}
+
+.producto-acciones {
+    margin-top: 8px;
+}
+
+.btn-agregar {
+    width: 100%;
+    background: #E6B800;
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-agregar:hover {
+    background: #cc9900;
+}
+
+.cantidad-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.cantidad-control button {
+    background: #2d2d2d;
+    color: white;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cantidad-control span {
+    font-size: 16px;
+    font-weight: bold;
+    min-width: 24px;
+    text-align: center;
+}
+
+/* Carrito */
+.carrito-contenido {
+    padding: 24px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.carrito-titulo {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.carrito-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    margin-bottom: 16px;
+}
+
+.carrito-tabla th {
+    background: #2d2d2d;
+    color: white;
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.carrito-tabla td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.carrito-total {
+    text-align: right;
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 24px;
+}
+
+.carrito-franja {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.carrito-franja h3 {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.franja-opciones {
+    display: flex;
+    gap: 12px;
+}
+
+.franja-btn {
+    flex: 1;
+    padding: 14px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.franja-btn.activo {
+    border-color: #2d2d2d;
+    background: #2d2d2d;
+    color: white;
+    font-weight: bold;
+}
+
+.cliente-error {
+    color: #c0392b;
+    background: #fde;
+    padding: 10px 16px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.carrito-btn-confirmar {
+    width: 100%;
+    padding: 16px;
+    background: #2d8c2d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.carrito-btn-confirmar:hover {
+    background: #236e23;
+}
+
+.carrito-btn-confirmar:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+/* Mis pedidos */
+.mispedidos-contenido {
+    padding: 24px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.pedidos-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pedido-cliente-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.pedido-cliente-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.pedido-cliente-numero {
+    font-weight: bold;
+    font-size: 15px;
+    color: #333;
+}
+
+.pedido-cliente-info {
+    display: flex;
+    gap: 20px;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.pedido-codigo {
+    font-size: 13px;
+    color: #555;
+    background: #f5f5f5;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin: 0;
+}
+
+.badge-estado-cliente {
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.cliente-cargando {
+    text-align: center;
+    padding: 40px;
+    color: #888;
+}
+
+.cliente-vacio {
+    text-align: center;
+    padding: 40px;
+    color: #888;
+    font-size: 16px;
+}
